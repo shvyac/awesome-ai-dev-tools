@@ -28,6 +28,7 @@ A curated list of AI-powered developer tools: terminals and networking, coding a
 - [CodeRabbit](https://www.coderabbit.ai/) - AI code review for pull requests: triage, summaries, security checks; works with GitHub and GitLab. *(closed source)*
 - [Git Tower](https://www.git-tower.com/) - Powerful Git client for Mac and Windows. *(closed source)*
 - [Cursor](https://cursor.com/) - AI coding agent and editor with desktop, CLI, and cloud agents. *(closed source)*
+- [Kite](https://kite.new) - Design tool with a hosted MCP server: Claude Code, Codex, Cursor and other agents draw editable frames, text and components in a shared file, and any frame copies out as HTML, React or Tailwind. Mac, Windows and browser; free plan. *(closed source)*
 
 ---
 
