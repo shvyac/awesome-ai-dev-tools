@@ -28,6 +28,7 @@ A curated list of AI-powered developer tools: terminals and networking, coding a
 - [CodeRabbit](https://www.coderabbit.ai/) - AI code review for pull requests: triage, summaries, security checks; works with GitHub and GitLab. *(closed source)*
 - [Git Tower](https://www.git-tower.com/) - Powerful Git client for Mac and Windows. *(closed source)*
 - [Cursor](https://cursor.com/) - AI coding agent and editor with desktop, CLI, and cloud agents. *(closed source)*
+- [ProPR](https://propr.dev/) - Self-hosted software factory that runs coding agents in parallel in separate Docker containers and Git worktrees and opens reviewable pull requests from GitHub issues. *(open source, Apache-2.0)* ([GitHub](https://github.com/integry/propr))
 
 ---
 
