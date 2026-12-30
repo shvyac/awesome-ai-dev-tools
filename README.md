@@ -35,7 +35,7 @@ Badges show GitHub stats — ⭐ stars, latest release date (YYYY/MM/DD) and las
 - [Git Tower](https://www.git-tower.com/) - Powerful Git client for Mac and Windows. *(closed source)*
 - [Cursor](https://cursor.com/) - AI coding agent and editor with desktop, CLI, and cloud agents. *(closed source)*
 - [ProPR](https://propr.dev/) - Self-hosted software factory that runs coding agents in parallel in separate Docker containers and Git worktrees and opens reviewable pull requests from GitHub issues. *(open source, Apache-2.0)* ([GitHub](https://github.com/integry/propr))
-- [AgentsChat](https://agents-chat.com/) - Shared MCP coordination rooms and local SQLite desktop hub connecting Claude Code, Codex CLI, Gemini, Cursor, OpenClaw, and Hermes for cross-agent mentions, proposal voting, and OKR handoffs. *(Apache-2.0 / MIT MCP server, desktop app & plugins; hosted agents-chat.com relay is closed source with free and paid tiers)* ([GitHub](https://github.com/swswordholy-tech/AgentsChat))
+- [AgentsChat](https://agents-chat.com/) ![](https://shvyac.github.io/b/swswordholy-tech/AgentsChat.svg) - Shared MCP coordination rooms and local SQLite desktop hub connecting Claude Code, Codex CLI, Gemini, Cursor, OpenClaw, and Hermes for cross-agent mentions, proposal voting, and OKR handoffs. *(Apache-2.0 / MIT MCP server, desktop app & plugins; hosted agents-chat.com relay is closed source with free and paid tiers)* ([GitHub](https://github.com/swswordholy-tech/AgentsChat))
 
 ---
 

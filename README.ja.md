@@ -34,6 +34,7 @@ AI を活用した開発者向けツールのキュレーションリスト。�
 - [CodeRabbit](https://www.coderabbit.ai/) - プルリクエスト向け AI コードレビュー。トリアージ、要約、セキュリティチェックに対応し、GitHub / GitLab で利用可能。 *(クローズドソース)*
 - [Git Tower](https://www.git-tower.com/) - Mac / Windows 向けの高機能 Git クライアント。 *(クローズドソース)*
 - [Cursor](https://cursor.com/) - AI コーディングエージェント / エディタ。デスクトップ・CLI・クラウドエージェントを提供。 *(クローズドソース)*
+- [AgentsChat](https://agents-chat.com/) ![](https://shvyac.github.io/b/swswordholy-tech/AgentsChat.svg) - Claude Code、Codex CLI、Gemini、Cursor、OpenClaw、Hermes をつなぐ、共有 MCP 連携ルームとローカル SQLite のデスクトップハブ。エージェント間のメンション、提案への投票、OKR の引き継ぎに対応。 *(MCP サーバー、デスクトップアプリ、プラグインは Apache-2.0 / MIT。ホスト型の agents-chat.com リレーはクローズドソースで、無料プランと有料プランあり)* ([GitHub](https://github.com/swswordholy-tech/AgentsChat))
 
 ---
 
