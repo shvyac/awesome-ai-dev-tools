@@ -37,6 +37,7 @@ AI を活用した開発者向けツールのキュレーションリスト。�
 - [Cursor](https://cursor.com/) - AI コーディングエージェント / エディタ。デスクトップ・CLI・クラウドエージェントを提供。 *(クローズドソース)*
 - [AgentsChat](https://agents-chat.com/) ![](https://shvyac.github.io/b/swswordholy-tech/AgentsChat.svg) - Claude Code、Codex CLI、Gemini、Cursor、OpenClaw、Hermes をつなぐ、共有 MCP 連携ルームとローカル SQLite のデスクトップハブ。エージェント間のメンション、提案への投票、OKR の引き継ぎに対応。 *(MCP サーバー、デスクトップアプリ、プラグインは Apache-2.0 / MIT。ホスト型の agents-chat.com リレーはクローズドソースで、無料プランと有料プランあり)* ([GitHub](https://github.com/swswordholy-tech/AgentsChat))
 - [Sandscale](https://sandscale.dev) - コーディングエージェントの作業をノートPCから移す。Pro プランでは開発者あたり最大30環境を同時に実行でき、各環境は最大16コア。 *(クローズドソース)*
+- [agent-qa](https://vostride.com) ![](https://shvyac.github.io/b/vostride/vostride.svg) - Web、Android、iOS 向けのソース公開の QA エージェント。永続的な memidex アプリメモリと、証拠に基づく自己改善を備える。 *(FSL-1.1-ALv2)* ([GitHub](https://github.com/vostride/vostride))
 
 ---
 
