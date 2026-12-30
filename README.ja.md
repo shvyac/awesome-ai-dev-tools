@@ -31,6 +31,7 @@ AI を活用した開発者向けツールのキュレーションリスト。�
 - [Warp](https://www.warp.dev/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/warpdotdev/warp.svg) - ターミナルから生まれたエージェント型開発環境(Rust 製)。モダンなターミナルに AI エージェントを統合。 ([GitHub](https://github.com/warpdotdev/warp))
 - [GitButler](https://gitbutler.com/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/gitbutlerapp/gitbutler.svg) - デスクトップ向け Git クライアント(Tauri / Rust / Svelte)。`but` CLI とスタックドブランチのワークフローを備え、通常の Git をベースに動作。 ([GitHub](https://github.com/gitbutlerapp/gitbutler))
 - [OpenCode](https://opencode.ai/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/anomalyco/opencode.svg) - オープンソースでプロバイダ非依存のコーディングエージェント。ターミナル UI・デスクトップアプリ・IDE 連携を提供し、ローカルモデルを含む多数のモデルプロバイダに対応。 *(オープンソース、MIT)* ([GitHub](https://github.com/anomalyco/opencode))
+- [Orkas](https://orkas.ai/use/developers/?lang=ja) ![](https://shvyac.github.io/b/Orkas-AI/Orkas.svg) - リポジトリの Issue から変更範囲を絞ったパッチと確認可能な検証結果を作る、ローカルファーストのデスクトップ AI ワークスペース。Commander が専門エージェントと対応するローカルのコーディングツールを連携させる。 *(オープンソース、MIT)* ([GitHub](https://github.com/Orkas-AI/Orkas))
 - [CodeRabbit](https://www.coderabbit.ai/) - プルリクエスト向け AI コードレビュー。トリアージ、要約、セキュリティチェックに対応し、GitHub / GitLab で利用可能。 *(クローズドソース)*
 - [Git Tower](https://www.git-tower.com/) - Mac / Windows 向けの高機能 Git クライアント。 *(クローズドソース)*
 - [Cursor](https://cursor.com/) - AI コーディングエージェント / エディタ。デスクトップ・CLI・クラウドエージェントを提供。 *(クローズドソース)*
