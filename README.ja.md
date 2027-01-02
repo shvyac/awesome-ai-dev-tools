@@ -20,6 +20,7 @@ AI を活用した開発者向けツールのキュレーションリスト。�
 ## ツール
 
 - [WARP CLI](https://developers.cloudflare.com/warp-client/) - Cloudflare WARP クライアントと `warp-cli` コマンドライン。1.1.1.1 経由の安全で高速な接続。macOS / Windows / Linux / iOS / Android 対応。 *(クローズドソース)*
+- [Proxy Workbench](https://proxyworkbench.com/) - 無料のオープンソース VPN と無料プロキシを一つにまとめたアプリ。Python CLI とオプションの MCP ステータス連携（既定で読み取り専用）を備える。 *(オープンソース、コアは AGPL-3.0-only、Android は GPL-3.0-only)* ([GitHub](https://github.com/DavidVoitenko/proxy-workbench))
 - [Factory AI](https://factory.ai/) - エンタープライズ向け AI コーディングエージェント (Droids)。デスクトップ・ターミナル・Web・CLI から利用でき、モデル非依存。 *(クローズドソース)*
 - [Claude Code](https://code.claude.com/docs/en/overview) ![](https://shvyac.github.io/b/anthropics/claude-code.svg) - Anthropic のエージェント型コーディングツール。ターミナル・IDE・デスクトップ・Web で動作し、コード編集、コマンド実行、git 操作を行う。MCP・スキル・プラグインに対応。 *(プロプライエタリ。GitHub リポジトリは Issue とプラグイン用)* ([GitHub](https://github.com/anthropics/claude-code))
 - [Codex CLI](https://developers.openai.com/codex) ![](https://shvyac.github.io/b/openai/codex.svg) - OpenAI の軽量コーディングエージェント。ターミナルで動作 (Rust 製)。サンドボックス実行、MCP 対応、クラウドタスクを備える。 *(オープンソース、Apache-2.0)* ([GitHub](https://github.com/openai/codex))
