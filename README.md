@@ -20,6 +20,7 @@ Badges show GitHub stats — ⭐ stars, latest release date (YYYY/MM/DD) and las
 ## Tools
 
 - [WARP CLI](https://developers.cloudflare.com/warp-client/) - Cloudflare WARP client with the `warp-cli` command line: secure, fast connectivity via 1.1.1.1 for macOS, Windows, Linux, iOS, and Android. *(closed source)*
+- [Proxy Workbench](https://proxyworkbench.com/) - Free open-source VPN and free proxy tools in one app, with a Python CLI and an optional read-only-by-default MCP status integration. *(open source; AGPL-3.0-only core, GPL-3.0-only Android)* ([GitHub](https://github.com/DavidVoitenko/proxy-workbench))
 - [Factory AI](https://factory.ai/) - AI coding agents (Droids) for the enterprise; works from desktop, terminal, web, and CLI, and is model agnostic. *(closed source)*
 - [Claude Code](https://code.claude.com/docs/en/overview) ![](https://shvyac.github.io/b/anthropics/claude-code.svg) - Anthropic's agentic coding tool for the terminal, IDEs, desktop, and web: edits code, runs commands, handles git workflows, and supports MCP, skills, and plugins. *(proprietary; the GitHub repo hosts issues and plugins)* ([GitHub](https://github.com/anthropics/claude-code))
 - [Codex CLI](https://developers.openai.com/codex) ![](https://shvyac.github.io/b/openai/codex.svg) - OpenAI's lightweight coding agent that runs in your terminal (Rust), with sandboxed execution, MCP support, and cloud tasks. *(open source, Apache-2.0)* ([GitHub](https://github.com/openai/codex))
